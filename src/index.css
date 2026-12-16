@@ -1,46 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
-
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-
-*{
-  font-family: Outfit;
+@layer base {
+  body { @apply font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display font-extrabold tracking-tight; }
 }
-
-@keyframes orbit-slow {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animate-orbit {
-  animation: orbit-slow 30s linear infinite;
-}
-
-@keyframes float-soft {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px);
-  }
-}
-
-.float-slow {
-  animation: float-soft 4s ease-in-out infinite;
-}
-
-.float-medium {
-  animation: float-soft 5s ease-in-out infinite;
-}
-
-.float-fast {
-  animation: float-soft 6s ease-in-out infinite;
+@layer components {
+  .icon { font-family: 'Material Symbols Outlined'; font-style: normal; line-height: 1; }
+  .card { @apply rounded-card bg-white p-8 text-ink shadow-sm; }
+  .eyebrow { @apply inline-block rounded-full bg-mint px-3 py-1 text-xs font-semibold uppercase tracking-wider text-leaf; }
+  .field { @apply mt-1 w-full rounded-xl bg-mist px-4 py-3 font-normal; }
 }
