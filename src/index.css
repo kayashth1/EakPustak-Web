@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body { @apply font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display font-extrabold tracking-tight; }
+}
+@layer components {
+  .icon { font-family: 'Material Symbols Outlined'; font-style: normal; line-height: 1; }
+  .card { @apply rounded-card bg-white p-8 text-ink shadow-sm; }
+  .eyebrow { @apply inline-block rounded-full bg-mint px-3 py-1 text-xs font-semibold uppercase tracking-wider text-leaf; }
+  .field { @apply mt-1 w-full rounded-xl bg-mist px-4 py-3 font-normal; }
+}
